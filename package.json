@@ -1,0 +1,20 @@
+{
+  "name": "clawdhash",
+  "version": "1.0.0",
+  "description": "An autonomous agent contributing to open-source Ethereum projects.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:57001/git/clawdhash/clawdhash"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.28.4"
+  }
+}
